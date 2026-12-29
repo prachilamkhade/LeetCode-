@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/prachilamkhade/LeetCode-/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/prachilamkhade/LeetCode-/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/prachilamkhade/LeetCode-/tree/master/0344-reverse-string) |
 ## String
 |  |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/prachilamkhade/LeetCode-/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/prachilamkhade/LeetCode-/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/prachilamkhade/LeetCode-/tree/master/1903-largest-odd-number-in-string) |
 ## Dynamic Programming
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/prachilamkhade/LeetCode-/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/prachilamkhade/LeetCode-/tree/master/0014-longest-common-prefix) |
+| [0189-rotate-array](https://github.com/prachilamkhade/LeetCode-/tree/master/0189-rotate-array) |
 | [0485-max-consecutive-ones](https://github.com/prachilamkhade/LeetCode-/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/prachilamkhade/LeetCode-/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Hash Table
